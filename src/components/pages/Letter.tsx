@@ -83,7 +83,8 @@ export function Letter() {
           </p>
           <p>
             With Valentine's Day coming, I was hoping…
-            <br />
+          </p>
+          <p>
             Would you let me take you out for dinner? I would really love to spend that evening with you.
           </p>
         </motion.div>
