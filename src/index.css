@@ -1,0 +1,85 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Great+Vibes&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap');
+
+@import 'tailwindcss/base';
+@import 'tailwindcss/components';
+@import 'tailwindcss/utilities';
+
+:root {
+  --cream: #FDF8F3;
+  --blush: #F8E8E8;
+  --dusty-rose: #D4A5A5;
+  --rose-dark: #C45C5C;
+  --text: #5C4A4A;
+}
+
+* {
+  -webkit-tap-highlight-color: transparent;
+  -webkit-touch-callout: none;
+}
+
+html {
+  height: 100%;
+  overflow: hidden;
+}
+
+body {
+  background-color: #F0E6E6; /* Slightly darker background for the "table" behind the book */
+  color: var(--text);
+  font-family: 'Cormorant Garamond', serif;
+  height: 100%;
+  overflow: hidden;
+  /* Safe area support for iPhone */
+  padding: env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left);
+}
+
+#root {
+  height: 100%;
+  width: 100%;
+}
+
+/* Safe area inset utility */
+.safe-area-inset {
+  padding-top: env(safe-area-inset-top);
+  padding-right: env(safe-area-inset-right);
+  padding-bottom: env(safe-area-inset-bottom);
+  padding-left: env(safe-area-inset-left);
+}
+
+/* Touch manipulation for better mobile performance */
+.touch-manipulation {
+  touch-action: manipulation;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Paper Texture Effect */
+.paper-texture {
+  background-color: var(--cream);
+  background-image: url("data:image/svg+xml,%3Csvg width='100' height='100' viewBox='0 0 100 100' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.8' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)' opacity='0.08'/%3E%3C/svg%3E");
+  box-shadow: 
+    inset 0 0 30px rgba(212, 165, 165, 0.1),
+    0 10px 20px rgba(0,0,0,0.1);
+}
+
+/* Floating Hearts Animation */
+@keyframes float {
+  0% { transform: translateY(0px) rotate(0deg); opacity: 0; }
+  20% { opacity: 0.8; }
+  100% { transform: translateY(-100px) rotate(20deg); opacity: 0; }
+}
+
+.floating-heart {
+  position: absolute;
+  animation: float 4s ease-in infinite;
+}
+
+/* Pulse Glow */
+@keyframes pulse-glow {
+  0% { box-shadow: 0 0 0 0 rgba(196, 92, 92, 0.4); }
+  70% { box-shadow: 0 0 0 15px rgba(196, 92, 92, 0); }
+  100% { box-shadow: 0 0 0 0 rgba(196, 92, 92, 0); }
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s infinite;
+}
