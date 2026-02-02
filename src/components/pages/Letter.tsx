@@ -79,10 +79,12 @@ export function Letter() {
             You have this way of making me feel comfortable, happy… and special in a way I didn't expect.
           </p>
           <p>
-            I really enjoy talking to you, laughing with you, and just sharing small things about our days.
+            I really enjoy talking to you, laughing with you and just sharing small things about our days.
           </p>
           <p>
-            With Valentine's Day coming, I was hoping… Would you let me take you out for dinner? I would really love to spend that evening with you.
+            With Valentine's Day coming, I was hoping…
+            <br />
+            Would you let me take you out for dinner? I would really love to spend that evening with you.
           </p>
         </motion.div>
 
